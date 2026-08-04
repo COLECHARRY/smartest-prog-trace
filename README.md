@@ -21,6 +21,20 @@ Both tools are copied from the verified local implementation and run without imp
 - `scripts/run.ps1`
 - `outputFiles/` (generated reports)
 
+## Dependencies and setup
+
+- Required runtime: Python 3.9+
+- Third-party Python dependencies: none currently
+
+Recommended one-command setup:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
 ## Quick start
 
 From this folder:

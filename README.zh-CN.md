@@ -21,6 +21,20 @@
 - `scripts/run.ps1`
 - `outputFiles/`（生成的报告）
 
+## 依赖与安装
+
+- 运行环境要求：Python 3.9+
+- 当前三方依赖：无（仅使用 Python 标准库）
+
+推荐一键初始化：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
 ## 快速开始
 
 在当前目录执行：
